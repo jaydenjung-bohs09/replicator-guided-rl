@@ -6,7 +6,7 @@ Source code for **Replicator-Guided Policy Initialization for Online Reinforceme
 
 **Authors:** Jayden Jung (first author; Brea Olinda High School) and Myoung-Wan Koo (corresponding author; Department of Computer Science and Engineering, Sogang University; mwkoo@sogang.ac.kr).
 
-**Code repository:** [https://github.com/jaydenjung-bohs09/Multi-Agent-Reinforcement-Learning-Through-Game-Theoretic-Replicator-Dynamics](https://github.com/jaydenjung-bohs09/Multi-Agent-Reinforcement-Learning-Through-Game-Theoretic-Replicator-Dynamics).
+**Code repository:** [https://github.com/jaydenjung-bohs09/replicator-guided-rl](https://github.com/jaydenjung-bohs09/replicator-guided-rl).
 
 This repository contains code and execution instructions. Experiment outputs, raw logs, manuscript files and precomputed figures are not included. The instructions below reproduce the analyses without an external account or API key.
 
